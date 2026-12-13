@@ -3,14 +3,219 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Benim Web Sitem</title>
+    <title>Kibele Restaurant | Dijital Menü</title>
     <style>
-        body { font-family: sans-serif; text-align: center; padding: 50px; background: #f4f4f9; }
-        h1 { color: #333; }
+        :root {
+            --primary: #d9534f;
+            --dark: #2c2c2c;
+            --light: #f9f8f6;
+            --card-bg: #ffffff;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--light); color: var(--dark); line-height: 1.6; }
+        
+        /* Üst Başlık */
+        header {
+            background: var(--dark);
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header h1 { font-size: 2.2rem; letter-spacing: 1px; margin-bottom: 8px; }
+        header p { color: #ccc; font-size: 1rem; }
+
+        /* Kategori Butonları */
+        .tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 20px;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        .tab-btn {
+            padding: 10px 20px;
+            border: 1px solid #ddd;
+            background: #fff;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+        .tab-btn.active, .tab-btn:hover {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+        }
+
+        /* Menü Listesi */
+        .container { max-width: 800px; margin: 30px auto; padding: 0 20px; }
+        .category-title {
+            font-size: 1.5rem;
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 8px;
+            margin: 30px 0 20px;
+            color: var(--dark);
+        }
+        .menu-item {
+            background: var(--card-bg);
+            padding: 18px 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+        .item-info h3 { font-size: 1.15rem; margin-bottom: 4px; }
+        .item-info p { font-size: 0.9rem; color: #666; }
+        .price {
+            font-size: 1.15rem;
+            font-weight: bold;
+            color: var(--primary);
+            white-space: nowrap;
+        }
+        footer { text-align: center; padding: 30px; color: #888; font-size: 0.9rem; }
     </style>
 </head>
 <body>
-    <h1>Merhaba Dünya!</h1>
-    <p>Bu site GitHub Pages üzerinde ücretsiz yayınlanıyor.</p>
+
+    <header>
+        <h1>KİBELERESTAURANT</h1>
+        <p>Taze malzemelerle hazırlanan günlük menümüz</p>
+    </header>
+
+    <div class="tabs">
+        <button class="tab-btn active" onclick="filterMenu('all', this)">Tümü</button>
+        <button class="tab-btn" onclick="filterMenu('baslangic', this)">Başlangıçlar</button>
+        <button class="tab-btn" onclick="filterMenu('anayemek', this)">Ana Yemekler</button>
+        <button class="tab-btn" onclick="filterMenu('tatli', this)">Tatlılar</button>
+        <button class="tab-btn" onclick="filterMenu('icecek', this)">İçecekler</button>
+    </div>
+
+    <div class="container">
+        <!-- BAŞLANGIÇLAR -->
+        <div class="menu-section" data-category="baslangic">
+            <h2 class="category-title">Başlangıçlar</h2>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Günün Çorbası</h3>
+                    <p>Kıtır ekmek ve limon eşliğinde taze süzme mercimek çorbası.</p>
+                </div>
+                <div class="price">95 ₺</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Çıtır Tavuk Sepeti</h3>
+                    <p>Baharatlı patates kızartması ve özel ballı hardal sos ile.</p>
+                </div>
+                <div class="price">180 ₺</div>
+            </div>
+        </div>
+
+        <!-- ANA YEMEKLER -->
+        <div class="menu-section" data-category="anayemek">
+            <h2 class="category-title">Ana Yemekler</h2>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Beef Fajita</h3>
+                </div>
+                <div class="price">550 ₺</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Chicken Fajita</h3>
+                </div>
+                <div class="price">450 ₺</div>
+            </div>
+        </div>
+
+        <button class="tab-btn" onclick="filterMenu('tatli', this)">Tatlılar / Desserts</button>
+
+        <!-- TATLILAR -->
+        <div class="menu-section" data-category="tatli">
+            <h2 class="category-title">Tatlılar</h2>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Pancake</h3>
+                </div>
+                <div class="price">150 ₺</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Waffle</h3>
+                </div>
+                <div class="price">200 ₺</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Tiramisu</h3>
+                </div>
+                <div class="price">200 ₺</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Milkshake</h3>
+                </div>
+                <div class="price">150 ₺</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Meyve Tabağı/Fruit Plate</h3>
+                </div>
+                <div class="price">450 ₺</div>
+            </div>
+        </div>
+
+        <!-- İÇECEKLER -->
+        <div class="menu-section" data-category="icecek">
+            <h2 class="category-title">İçecekler</h2>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Ev Yapımı Limonata</h3>
+                    <p>Taze nane yaprakları ve gerçek limon suyu ile hazırlanır.</p>
+                </div>
+                <div class="price">85 ₺</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Yayık Ayran</h3>
+                    <p>Bol köpüklü, soğuk servis edilir.</p>
+                </div>
+                <div class="price">55 ₺</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Türk Kahvesi</h3>
+                    <p>Çifte kavrulmuş lokum ve su eşliğinde.</p>
+                </div>
+                <div class="price">70 ₺</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Afiyet Olsun • Masadaki QR kodu okutarak menüye dilediğiniz an ulaşabilirsiniz.
+    </footer>
+
+    <script>
+        function filterMenu(category, btn) {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            document.querySelectorAll('.menu-section').forEach(sec => {
+                if (category === 'all' || sec.dataset.category === category) {
+                    sec.style.display = 'block';
+                } else {
+                    sec.style.display = 'none';
+                }
+            });
+        }
+    </script>
 </body>
 </html>
