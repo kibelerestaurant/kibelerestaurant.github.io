@@ -6,6 +6,7 @@
     <title>Kibele Restaurant | Dijital Menü</title>
     <style>
         :root {
+            color-scheme: light;
             --primary: #0097a7;
             --dark: #006064;
             --light: #f4fbfb;
@@ -42,19 +43,28 @@
             top: 0;
             z-index: 10;
         }
-        .tab-btn {
-            padding: 10px 20px;
+         .tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            padding: 12px 10px;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+         .tab-btn {
+            padding: 6px 13px;
+            font-size: 0.82rem;
             border: 1px solid #ddd;
             background: #fff;
-            border-radius: 25px;
+            color: #111111;
+            border-radius: 20px;
             cursor: pointer;
             font-weight: 600;
             transition: all 0.2s;
-        }
-        .tab-btn.active, .tab-btn:hover {
-            background: var(--primary);
-            color: #fff;
-            border-color: var(--primary);
         }
 
         /* Menü Listesi */
