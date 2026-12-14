@@ -62,6 +62,14 @@
             margin: 30px 0 20px;
             color: #111111;
         }
+        .subcategory-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin: 22px 0 12px;
+            padding-left: 10px;
+            border-left: 3px solid var(--primary);
+        }
         .menu-item {
             background: var(--card-bg);
             padding: 18px 20px;
@@ -109,88 +117,29 @@
 
     <div class="container">
         <!-- ANA YEMEKLER -->
-        <div class="menu-section" data-category="anayemek">
+       <div class="menu-section" data-category="anayemek">
             <h2 class="category-title">Ana Yemekler</h2>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Biftek Fajita</h3>
-                </div>
-                <div class="price">550 ₺</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Tavuk Fajita</h3>
-                </div>
-                <div class="price">450 ₺</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Fileto Biftek</h3>
-                </div>
-                <div class="price">1250 ₺</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Bonfile Biftek</h3>
-                </div>
-                <div class="price">1250 ₺</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Izgara Köfte</h3>
-                </div>
-                <div class="price">450 ₺</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Izgara Kuzu Pirzola</h3>
-                </div>
-                <div class="price">700 ₺</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Körili Tavuk</h3>
-                </div>
-                <div class="price">350 ₺</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Tavuk Tava</h3>
-                </div>
-                <div class="price">350 ₺</div>
-            </div>
-             <div class="menu-item">
-                <div class="item-info">
-                    <h3>Acı Soslu Tavuk</h3>
-                </div>
-                <div class="price">350 ₺</div>
-            </div>
-             <div class="menu-item">
-                <div class="item-info">
-                    <h3>Kremalı Mantarlı Tavuk</h3>
-                </div>
-                <div class="price">350 ₺</div>
-            </div>
-             <div class="menu-item">
-                <div class="item-info">
-                    <h3>Çıtır Tavuk</h3>
-                </div>
-                <div class="price">350 ₺</div>
-            </div>
-             <div class="menu-item">
-                <div class="item-info">
-                    <h3>Tavuklu Sezar Salata</h3>
-                </div>
-                <div class="price">400 ₺</div>
-            </div>
-             <div class="menu-item">
-                <div class="item-info">
-                    <h3>Karışık Salata</h3>
-                </div>
-                <div class="price">150 ₺</div>
-            </div>
-        </div>
 
+            <h3 class="subcategory-title">Etli Yemekler</h3>
+            <div class="menu-item"><div class="item-info"><h3>Biftek Fajita</h3></div><div class="price">550 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Fileto Biftek</h3></div><div class="price">1250 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Bonfile Biftek</h3></div><div class="price">1250 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Izgara Köfte</h3></div><div class="price">450 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Izgara Kuzu Pirzola</h3></div><div class="price">700 ₺</div></div>
+
+            <h3 class="subcategory-title">Tavuklu Yemekler</h3>
+            <div class="menu-item"><div class="item-info"><h3>Tavuk Fajita</h3></div><div class="price">450 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Körili Tavuk</h3></div><div class="price">350 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Tavuk Tava</h3></div><div class="price">350 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Acı Soslu Tavuk</h3></div><div class="price">350 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Kremalı Mantarlı Tavuk</h3></div><div class="price">350 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Tavuklu Sezar Salata</h3></div><div class="price">400 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Çıtır Tavuk</h3></div><div class="price">350 ₺</div></div>
+
+            <h3 class="subcategory-title">Salatalar</h3>
+            <div class="menu-item"><div class="item-info"><h3>Karışık Salata</h3></div><div class="price">150 ₺</div></div>
+        </div>
+        
           <!-- PASTA & PIZZA -->
         <div class="menu-section" data-category="pasta&pizza">
             <h2 class="category-title">Pasta & Pizza</h2>
@@ -228,6 +177,12 @@
             <div class="menu-item">
                 <div class="item-info"><h3>Juices</h3></div>
                 <div class="price">100 ₺</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Milkshake</h3>
+                </div>
+                <div class="price">150 ₺</div>
             </div>
             <div class="menu-item">
                 <div class="item-info"><h3>Soda</h3></div>
@@ -383,12 +338,6 @@
                     <h3>Tiramisu</h3>
                 </div>
                 <div class="price">200 ₺</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Milkshake</h3>
-                </div>
-                <div class="price">150 ₺</div>
             </div>
             <div class="menu-item">
                 <div class="item-info">
