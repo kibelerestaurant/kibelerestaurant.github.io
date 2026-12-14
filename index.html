@@ -128,7 +128,8 @@
 
     <div class="tabs">
         <button class="tab-btn" onclick="filterMenu('anayemek', this)">Ana Yemekler</button>
-        <button class="tab-btn" onclick="filterMenu('pasta&pizza', this)">Pasta & Pizza</button>
+        <button class="tab-btn" onclick="filterMenu('pasta', this)">Pasta</button>
+        <button class="tab-btn" onclick="filterMenu('pizza&hamburger', this)">Pizza & Hamburger</button>
         <button class="tab-btn" onclick="filterMenu('tatli', this)">Tatlılar</button>
         <button class="tab-btn" onclick="filterMenu('colddrinks', this)">Cold Drinks</button>
         <button class="tab-btn" onclick="filterMenu('hotdrinks', this)">Hot Drinks</button>
@@ -158,33 +159,39 @@
             <div class="menu-item"><div class="item-info"><h3>Tavuklu Sezar Salata</h3></div><div class="price">400 ₺</div></div>
             <div class="menu-item"><div class="item-info"><h3>Çıtır Tavuk</h3></div><div class="price">350 ₺</div></div>
 
+            <h3 class="subcategory-title">Balık</h3>
+            <div class="menu-item"><div class="item-info"><h3>Levrek</h3></div><div class="price">600 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Çupra</h3></div><div class="price">600 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Somon</h3></div><div class="price">600 ₺</div></div>
+           
+
             <h3 class="subcategory-title">Salatalar</h3>
             <div class="menu-item"><div class="item-info"><h3>Karışık Salata</h3></div><div class="price">150 ₺</div></div>
         </div>
         
-          <!-- PASTA & PIZZA -->
-        <div class="menu-section" data-category="pasta&pizza">
-            <h2 class="category-title">Pasta & Pizza</h2>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Spagetti Bolonez</h3>
-                </div>
-                <div class="price">325 ₺</div>
-            </div>
-                 <div class="menu-item">
-                <div class="item-info">
-                    <h3>Fetuccine Alfredo</h3>
-                </div>
-                <div class="price">325 ₺</div>
-            </div>
-                 <div class="menu-item">
-                <div class="item-info">
-                    <h3>Scampi Alfredo</h3>
-                </div>
-                <div class="price">475 ₺</div>
-             </div>
+          <!-- PASTA -->
+    <div class="menu-section" data-category="pasta">
+            <h2 class="category-title">Pasta</h2>
+            <div class="menu-item"><div class="item-info"><h3>Spagetti Bolonez</h3></div><div class="price">325 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Fetuccine Alfredo</h3></div><div class="price">325 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Scampi Alfredo</h3></div><div class="price">475 ₺</div></div>
         </div>
+        
+       <!-- Pizza & Hamburger -->
+        <div class="menu-section" data-category="pizza&hamburger">
+            <h2 class="category-title">Pizza & Hamburger</h2>
 
+            <h3 class="subcategory-title">Pizza</h3>
+            <div class="menu-item"><div class="item-info"><h3>Mix Pizza</h3></div><div class="price">400 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Sucuklu Pizza</h3></div><div class="price">400 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Mantarlı Pizza</h3></div><div class="price">400 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Vegetarian Pizza</h3></div><div class="price">400 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Margarita Pizza</h3></div><div class="price">400 ₺</div></div>
+
+            <h3 class="subcategory-title">Hamburger</h3>
+            <div class="menu-item"><div class="item-info"><h3>Et Burger</h3></div><div class="price">300 ₺</div></div>
+            <div class="menu-item"><div class="item-info"><h3>Tavuk Burger</h3></div><div class="price">400 ₺</div></div>
+        
             <!-- COLD DRINKS -->
         <div class="menu-section" data-category="colddrinks">
             <h2 class="category-title">Cold Drinks</h2>
