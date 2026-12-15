@@ -110,7 +110,7 @@
             padding-left: 10px;
             border-left: 3px solid #007987;
         }
-        .menu-item {
+              .menu-item {
             background: var(--card-bg);
             padding: 16px 20px;
             margin-bottom: 12px;
@@ -118,7 +118,30 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.17);
+            gap: 15px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+        }
+        .item-info {
+            flex: 1;
+        }
+        .item-desc {
+            font-size: 0.84rem;
+            color: #5f6c72;
+            margin: 5px 0 0;
+            line-height: 1.4;
+            font-weight: 400;
+            font-style: normal;
+        }
+        .item-kcal {
+            display: inline-block;
+            font-size: 0.74rem;
+            font-weight: 600;
+            color: #007987;
+            background: rgba(0, 121, 135, 0.08);
+            padding: 2px 8px;
+            border-radius: 6px;
+            margin-top: 7px;
+            letter-spacing: 0.3px;
         }
          .item-info h3 { 
             font-size: 1.15rem; 
@@ -202,7 +225,14 @@
             </p>
             
             <h3 class="subcategory-title">Pizza</h3>
-            <div class="menu-item"><div class="item-info"><h3>Mix Pizza</h3></div><div class="price">400 ₺</div></div>
+            <div class="menu-item">
+    <div class="item-info">
+        <h3>Mix Pizza</h3>
+        <p class="item-desc">Özel domates sosu, mozzarella peyniri, sucuk, sosis, mantar, yeşil biber, siyah zeytin ve mısır</p>
+        <span class="item-kcal">980 kcal</span>
+    </div>
+    <div class="price">400 ₺</div>
+</div>
             <div class="menu-item"><div class="item-info"><h3>Sucuklu Pizza</h3></div><div class="price">400 ₺</div></div>
             <div class="menu-item"><div class="item-info"><h3>Mantarlı Pizza</h3></div><div class="price">400 ₺</div></div>
             <div class="menu-item"><div class="item-info"><h3>Vegetarian Pizza</h3></div><div class="price">400 ₺</div></div>
