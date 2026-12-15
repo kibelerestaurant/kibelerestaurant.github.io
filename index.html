@@ -159,6 +159,38 @@
             white-space: nowrap;
         }
         footer { text-align: center; padding: 30px; color: #888; font-size: 0.9rem; }
+         /* Tıklanabilir açıklama ve kalori alanı */
+        .menu-item.has-details {
+            cursor: pointer;
+            transition: transform 0.15s ease, box-shadow 0.2s ease;
+        }
+        .menu-item.has-details:active {
+            transform: scale(0.99);
+        }
+        .menu-item.has-details .item-info h3::after {
+            content: ' ▾';
+            font-size: 0.95rem;
+            color: #007987;
+            font-style: normal;
+            margin-left: 4px;
+            display: inline-block;
+            transition: transform 0.25s ease;
+        }
+        .menu-item.has-details.open .item-info h3::after {
+            transform: rotate(180deg);
+        }
+        .item-details {
+            display: none;
+            margin-top: 4px;
+        }
+        .menu-item.open .item-details {
+            display: block;
+            animation: fadeInDetails 0.25s ease;
+        }
+        @keyframes fadeInDetails {
+            from { opacity: 0; transform: translateY(-4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
     </style>
 </head>
 <body>
@@ -440,6 +472,26 @@
                 }
             });
         }
+        // İçindekiler ve kalori alanı olan kartları tıklanabilir yap
+    document.querySelectorAll('.menu-item').forEach(item => {
+        const desc = item.querySelector('.item-desc');
+        const kcal = item.querySelector('.item-kcal');
+        
+        if (desc || kcal) {
+            item.classList.add('has-details');
+            const detailsWrapper = document.createElement('div');
+            detailsWrapper.className = 'item-details';
+            
+            if (desc) detailsWrapper.appendChild(desc);
+            if (kcal) detailsWrapper.appendChild(kcal);
+            
+            item.querySelector('.item-info').appendChild(detailsWrapper);
+            
+            item.addEventListener('click', () => {
+                item.classList.toggle('open');
+            });
+        }
+    });
     </script>
 </body>
 </html>
